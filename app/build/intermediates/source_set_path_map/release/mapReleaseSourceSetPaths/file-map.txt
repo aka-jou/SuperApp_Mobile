@@ -1,0 +1,77 @@
+com.superapp-room-ktx-2.6.1-0 C:\Users\pedro\.gradle\caches\9.0.0\transforms\02a9bfd33e4549bf70f2815de8ba1fd1\transformed\room-ktx-2.6.1\res
+com.superapp-ui-util-release-1 C:\Users\pedro\.gradle\caches\9.0.0\transforms\04a8b40efc75e72ccd09e693c7060fcb\transformed\ui-util-release\res
+com.superapp-hilt-navigation-compose-1.2.0-2 C:\Users\pedro\.gradle\caches\9.0.0\transforms\0930cd55214faafabc4e70818ac3c721\transformed\hilt-navigation-compose-1.2.0\res
+com.superapp-datastore-core-release-3 C:\Users\pedro\.gradle\caches\9.0.0\transforms\0e428e5743107d7a6e9f83d8badaba53\transformed\datastore-core-release\res
+com.superapp-lifecycle-livedata-2.8.1-4 C:\Users\pedro\.gradle\caches\9.0.0\transforms\0e7083bf2c43c74fb48c9d6b9609c1ed\transformed\lifecycle-livedata-2.8.1\res
+com.superapp-appcompat-1.7.0-5 C:\Users\pedro\.gradle\caches\9.0.0\transforms\124627910723f25b4756d06cd71effe9\transformed\appcompat-1.7.0\res
+com.superapp-lifecycle-viewmodel-release-6 C:\Users\pedro\.gradle\caches\9.0.0\transforms\1a88d5ffbbffdbed57a19854e43e4722\transformed\lifecycle-viewmodel-release\res
+com.superapp-savedstate-ktx-1.2.1-7 C:\Users\pedro\.gradle\caches\9.0.0\transforms\1ff75c470a87da7e782a3643197ad275\transformed\savedstate-ktx-1.2.1\res
+com.superapp-coordinatorlayout-1.1.0-8 C:\Users\pedro\.gradle\caches\9.0.0\transforms\20cf39625920c3208f43a8f012e32078\transformed\coordinatorlayout-1.1.0\res
+com.superapp-savedstate-1.2.1-9 C:\Users\pedro\.gradle\caches\9.0.0\transforms\2604b027f31212e917d5bf0738fc1f8c\transformed\savedstate-1.2.1\res
+com.superapp-navigation-common-ktx-2.7.7-10 C:\Users\pedro\.gradle\caches\9.0.0\transforms\28b2ec3f4ce62a04715324005b1fbfa9\transformed\navigation-common-ktx-2.7.7\res
+com.superapp-startup-runtime-1.1.1-11 C:\Users\pedro\.gradle\caches\9.0.0\transforms\2a7e5ab978e84f7b8801362775431270\transformed\startup-runtime-1.1.1\res
+com.superapp-ui-release-12 C:\Users\pedro\.gradle\caches\9.0.0\transforms\2a8155caf442b27e798fee4faf0471c4\transformed\ui-release\res
+com.superapp-core-runtime-2.2.0-13 C:\Users\pedro\.gradle\caches\9.0.0\transforms\2ff8a2d151cf9745f97257b66bf16374\transformed\core-runtime-2.2.0\res
+com.superapp-ui-graphics-release-14 C:\Users\pedro\.gradle\caches\9.0.0\transforms\2ffa5932b55bbc57b076265fbc7b0392\transformed\ui-graphics-release\res
+com.superapp-material-ripple-release-15 C:\Users\pedro\.gradle\caches\9.0.0\transforms\366a9f0fbb3b044806966dbfb68294fb\transformed\material-ripple-release\res
+com.superapp-core-ktx-1.13.1-16 C:\Users\pedro\.gradle\caches\9.0.0\transforms\3f1885a54a03fc78ba6fdd350ec7f1dd\transformed\core-ktx-1.13.1\res
+com.superapp-recyclerview-1.1.0-17 C:\Users\pedro\.gradle\caches\9.0.0\transforms\3fa04eca3f4846aa49a73adc73b15bfd\transformed\recyclerview-1.1.0\res
+com.superapp-osmdroid-android-6.1.18-18 C:\Users\pedro\.gradle\caches\9.0.0\transforms\40cf204bcbc87c75f00dd6aa28d2053d\transformed\osmdroid-android-6.1.18\res
+com.superapp-lifecycle-runtime-release-19 C:\Users\pedro\.gradle\caches\9.0.0\transforms\410b633d92ea9eca6c3c615553b65baf\transformed\lifecycle-runtime-release\res
+com.superapp-constraintlayout-2.0.1-20 C:\Users\pedro\.gradle\caches\9.0.0\transforms\42aba10a3845ba302674858a2f19664d\transformed\constraintlayout-2.0.1\res
+com.superapp-ui-geometry-release-21 C:\Users\pedro\.gradle\caches\9.0.0\transforms\45778d5fe21fa8c1328c6f2ed3c82efe\transformed\ui-geometry-release\res
+com.superapp-material-1.12.0-22 C:\Users\pedro\.gradle\caches\9.0.0\transforms\47e32ed0186d0e52337ddbf2a0eaebc5\transformed\material-1.12.0\res
+com.superapp-activity-compose-1.9.0-23 C:\Users\pedro\.gradle\caches\9.0.0\transforms\57be92303f2eab6cddfe9804eb25d60d\transformed\activity-compose-1.9.0\res
+com.superapp-lifecycle-livedata-core-ktx-2.8.1-24 C:\Users\pedro\.gradle\caches\9.0.0\transforms\5b46d869b43fb2d0a54e73a86f48d7d3\transformed\lifecycle-livedata-core-ktx-2.8.1\res
+com.superapp-hilt-navigation-1.2.0-25 C:\Users\pedro\.gradle\caches\9.0.0\transforms\5e8f219d486d07507861cc1d673602f9\transformed\hilt-navigation-1.2.0\res
+com.superapp-emoji2-1.3.0-26 C:\Users\pedro\.gradle\caches\9.0.0\transforms\60d41c4ea31c4fd4a244ef5fb3437830\transformed\emoji2-1.3.0\res
+com.superapp-lifecycle-process-2.8.1-27 C:\Users\pedro\.gradle\caches\9.0.0\transforms\6578ddedd31c176844a38f69ab58c2bc\transformed\lifecycle-process-2.8.1\res
+com.superapp-ui-unit-release-28 C:\Users\pedro\.gradle\caches\9.0.0\transforms\6a9b4460754b6a151479047926b01a73\transformed\ui-unit-release\res
+com.superapp-play-services-basement-18.4.0-29 C:\Users\pedro\.gradle\caches\9.0.0\transforms\6b4f24f87d66ae3576a58db0c110f82e\transformed\play-services-basement-18.4.0\res
+com.superapp-lifecycle-viewmodel-savedstate-2.8.1-30 C:\Users\pedro\.gradle\caches\9.0.0\transforms\71bc34a872226f25e98c34f1e44e0ab3\transformed\lifecycle-viewmodel-savedstate-2.8.1\res
+com.superapp-activity-1.9.0-31 C:\Users\pedro\.gradle\caches\9.0.0\transforms\72ab159969f742e42d852777fe85b849\transformed\activity-1.9.0\res
+com.superapp-ui-text-release-32 C:\Users\pedro\.gradle\caches\9.0.0\transforms\78621a012ed880a7ecc13b0cd0b83db7\transformed\ui-text-release\res
+com.superapp-cardview-1.0.0-33 C:\Users\pedro\.gradle\caches\9.0.0\transforms\7bad52d6bf0a9379d7e901c03285eb7c\transformed\cardview-1.0.0\res
+com.superapp-runtime-release-34 C:\Users\pedro\.gradle\caches\9.0.0\transforms\7cf0bef9c1f69df2864738fd25ced3f8\transformed\runtime-release\res
+com.superapp-navigation-common-2.7.7-35 C:\Users\pedro\.gradle\caches\9.0.0\transforms\806edf930a288e3c86313de13a260f19\transformed\navigation-common-2.7.7\res
+com.superapp-sqlite-framework-2.4.0-36 C:\Users\pedro\.gradle\caches\9.0.0\transforms\8b9cd2a01f1906542fedc4160789d6ac\transformed\sqlite-framework-2.4.0\res
+com.superapp-foundation-layout-release-37 C:\Users\pedro\.gradle\caches\9.0.0\transforms\955c33e387a844a7d0c65085f518c59d\transformed\foundation-layout-release\res
+com.superapp-emoji2-views-helper-1.3.0-38 C:\Users\pedro\.gradle\caches\9.0.0\transforms\98ab7a4c55747ecd4ec39b87c156448b\transformed\emoji2-views-helper-1.3.0\res
+com.superapp-lifecycle-viewmodel-ktx-2.8.1-39 C:\Users\pedro\.gradle\caches\9.0.0\transforms\a2e0b0b56108cb19ab71f7d3411cd99a\transformed\lifecycle-viewmodel-ktx-2.8.1\res
+com.superapp-viewpager2-1.0.0-40 C:\Users\pedro\.gradle\caches\9.0.0\transforms\a5128217349762ea94dbb12ed68734c8\transformed\viewpager2-1.0.0\res
+com.superapp-lifecycle-runtime-ktx-release-41 C:\Users\pedro\.gradle\caches\9.0.0\transforms\a8e2fa22a51ae89cc0dbf572b224ae4d\transformed\lifecycle-runtime-ktx-release\res
+com.superapp-profileinstaller-1.3.1-42 C:\Users\pedro\.gradle\caches\9.0.0\transforms\ab58a5c1aa93a60042cdbcc41eba1183\transformed\profileinstaller-1.3.1\res
+com.superapp-runtime-saveable-release-43 C:\Users\pedro\.gradle\caches\9.0.0\transforms\ac7a2c6e0d35300ad1fa727f3f0dd898\transformed\runtime-saveable-release\res
+com.superapp-sqlite-2.4.0-44 C:\Users\pedro\.gradle\caches\9.0.0\transforms\af1a93be971b90d5f4b6d27f07dced01\transformed\sqlite-2.4.0\res
+com.superapp-lifecycle-livedata-core-2.8.1-45 C:\Users\pedro\.gradle\caches\9.0.0\transforms\b582b93babdc670c0561866efb38d23a\transformed\lifecycle-livedata-core-2.8.1\res
+com.superapp-coil-base-2.6.0-46 C:\Users\pedro\.gradle\caches\9.0.0\transforms\b691c70ecba0805855c90d0b7c54abae\transformed\coil-base-2.6.0\res
+com.superapp-fragment-1.5.4-47 C:\Users\pedro\.gradle\caches\9.0.0\transforms\b8a86e0d1d7c1d0b5b70a4600d71306f\transformed\fragment-1.5.4\res
+com.superapp-play-services-base-18.5.0-48 C:\Users\pedro\.gradle\caches\9.0.0\transforms\c390581e7f7abfd3960412db9170fdcd\transformed\play-services-base-18.5.0\res
+com.superapp-material-icons-extended-release-49 C:\Users\pedro\.gradle\caches\9.0.0\transforms\c9eb408ace9edcc850d8c40a87574a87\transformed\material-icons-extended-release\res
+com.superapp-annotation-experimental-1.4.0-50 C:\Users\pedro\.gradle\caches\9.0.0\transforms\cb6f7133602b1b9a5d4d3d2c1e3a8d27\transformed\annotation-experimental-1.4.0\res
+com.superapp-appcompat-resources-1.7.0-51 C:\Users\pedro\.gradle\caches\9.0.0\transforms\d07b83f4453f6a7c4699b209e1f38e0b\transformed\appcompat-resources-1.7.0\res
+com.superapp-drawerlayout-1.1.1-52 C:\Users\pedro\.gradle\caches\9.0.0\transforms\d10b15a00223877cba0617f14132d070\transformed\drawerlayout-1.1.1\res
+com.superapp-navigation-runtime-ktx-2.7.7-53 C:\Users\pedro\.gradle\caches\9.0.0\transforms\d75a009e5c366cd9cd0f788269520d85\transformed\navigation-runtime-ktx-2.7.7\res
+com.superapp-ui-tooling-preview-release-54 C:\Users\pedro\.gradle\caches\9.0.0\transforms\d8babf962c94a72d9a8581801e89b3e8\transformed\ui-tooling-preview-release\res
+com.superapp-datastore-release-55 C:\Users\pedro\.gradle\caches\9.0.0\transforms\daec977a52ff572536a3210f26ed8d98\transformed\datastore-release\res
+com.superapp-activity-ktx-1.9.0-56 C:\Users\pedro\.gradle\caches\9.0.0\transforms\db5461d3f688a4ce46fda18bf8b78f02\transformed\activity-ktx-1.9.0\res
+com.superapp-room-runtime-2.6.1-57 C:\Users\pedro\.gradle\caches\9.0.0\transforms\dd5503c5dc563bad9b741477183a2bd6\transformed\room-runtime-2.6.1\res
+com.superapp-animation-release-58 C:\Users\pedro\.gradle\caches\9.0.0\transforms\dfafb5525ffd481983dc51d72b50bf1f\transformed\animation-release\res
+com.superapp-foundation-release-59 C:\Users\pedro\.gradle\caches\9.0.0\transforms\e07abc0e6cbd99266eddaf1190188d61\transformed\foundation-release\res
+com.superapp-navigation-compose-2.7.7-60 C:\Users\pedro\.gradle\caches\9.0.0\transforms\e19876942b9d19a14b5dc8894ce923ff\transformed\navigation-compose-2.7.7\res
+com.superapp-lifecycle-viewmodel-compose-release-61 C:\Users\pedro\.gradle\caches\9.0.0\transforms\e56878f0a750dcd034e8b5bae4cfb2e4\transformed\lifecycle-viewmodel-compose-release\res
+com.superapp-lifecycle-runtime-compose-release-62 C:\Users\pedro\.gradle\caches\9.0.0\transforms\ee472d92327301de85789ccda5527148\transformed\lifecycle-runtime-compose-release\res
+com.superapp-material-icons-core-release-63 C:\Users\pedro\.gradle\caches\9.0.0\transforms\f3f2abf7a57073984818e3283dc1c471\transformed\material-icons-core-release\res
+com.superapp-datastore-preferences-release-64 C:\Users\pedro\.gradle\caches\9.0.0\transforms\f49063ea7384468ec7d3260bb10ad7fc\transformed\datastore-preferences-release\res
+com.superapp-material3-release-65 C:\Users\pedro\.gradle\caches\9.0.0\transforms\f762bbaa00a7c317e9467acb82bf3107\transformed\material3-release\res
+com.superapp-animation-core-release-66 C:\Users\pedro\.gradle\caches\9.0.0\transforms\f8e2ef8987a26e08393e1f03e5e56749\transformed\animation-core-release\res
+com.superapp-navigation-runtime-2.7.7-67 C:\Users\pedro\.gradle\caches\9.0.0\transforms\f91d8825f04b48fca1f3dba8b013ca72\transformed\navigation-runtime-2.7.7\res
+com.superapp-transition-1.5.0-68 C:\Users\pedro\.gradle\caches\9.0.0\transforms\f938fb593f8066f4222a9f5eb489a8ce\transformed\transition-1.5.0\res
+com.superapp-core-1.13.1-69 C:\Users\pedro\.gradle\caches\9.0.0\transforms\fc98d668b8b3f0cceba9cbce6dd8fdb5\transformed\core-1.13.1\res
+com.superapp-customview-poolingcontainer-1.0.0-70 C:\Users\pedro\.gradle\caches\9.0.0\transforms\fd540ee50c6d13642e8d0ee33e71bf9e\transformed\customview-poolingcontainer-1.0.0\res
+com.superapp-resValues-71 C:\Users\pedro\Downloads\superapp (2)\superapp\new\super-app1111\android\app\build\generated\res\resValues\release
+com.superapp-packageReleaseResources-72 C:\Users\pedro\Downloads\superapp (2)\superapp\new\super-app1111\android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.superapp-packageReleaseResources-73 C:\Users\pedro\Downloads\superapp (2)\superapp\new\super-app1111\android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.superapp-release-74 C:\Users\pedro\Downloads\superapp (2)\superapp\new\super-app1111\android\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.superapp-main-75 C:\Users\pedro\Downloads\superapp (2)\superapp\new\super-app1111\android\app\src\main\res
+com.superapp-release-76 C:\Users\pedro\Downloads\superapp (2)\superapp\new\super-app1111\android\app\src\release\res
